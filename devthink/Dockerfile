@@ -201,7 +201,7 @@ ARG NODE_IMAGE="node:26.13.1-bookworm-slim@sha256:5df79989ed685e09f0a98019db4ceb
 # Dockerfile always anticipated in its nodesource case arm. the version
 # pins to the .nvmrc/engines floor the toolchain stages carry: the
 # toolchain only builds, the runtime serves the same line.
-ARG NODE_RUNTIME_VERSION="26.13.1"
+ARG NODE_RUNTIME_VERSION="26.14.0"
 
 # ---------------------------------------------------------------------------
 # stage 1: deps (the pinned toolchain and the frozen dependency layer)

@@ -289,6 +289,7 @@ export async function runsweepsuite() {
     "learn.microsoft.com",
     "hub.docker.com",
     "auth.docker.io",
+    "registry-1.docker.io",
     "gcr.io",
     "biomejs.dev",
     "bitbucket.org",

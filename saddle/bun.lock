@@ -1231,7 +1231,7 @@
         "@rendiv/transitions": "^0.2.6",
         "@reportportal/agent-js-playwright": "^5.5.0",
         "@resvg/resvg-js": "^2.6.2",
-        "@rive-app/canvas-advanced": "^2.51.0",
+        "@rive-app/canvas-advanced": "^2.55.1",
         "@rive-app/react-webgl2": "^4.41.0",
         "@rnx-kit/eslint-plugin": "^0.8.6",
         "@rolldown/plugin-babel": "^0.2.0",
@@ -5111,7 +5111,7 @@
         "@rendiv/transitions": "^0.2.6",
         "@reportportal/agent-js-playwright": "^5.5.0",
         "@resvg/resvg-js": "^2.6.2",
-        "@rive-app/canvas-advanced": "^2.51.0",
+        "@rive-app/canvas-advanced": "^2.55.1",
         "@rive-app/react-webgl2": "^4.41.0",
         "@rnx-kit/eslint-plugin": "^0.8.6",
         "@rolldown/plugin-babel": "^0.2.0",
@@ -9024,7 +9024,7 @@
     "@rendiv/transitions": "^0.2.6",
     "@reportportal/agent-js-playwright": "^5.5.0",
     "@resvg/resvg-js": "^2.6.2",
-    "@rive-app/canvas-advanced": "^2.51.0",
+    "@rive-app/canvas-advanced": "^2.55.1",
     "@rive-app/react-webgl2": "^4.41.0",
     "@rnx-kit/eslint-plugin": "^0.8.6",
     "@rolldown/plugin-babel": "^0.2.0",
@@ -19898,7 +19898,7 @@
 
     "@ripple-ts/adapter": ["@ripple-ts/adapter@0.4.7", "", {}, "sha512-kbCNpgtERqDd5PHLZ/FdpNngI+pL7STCsUqotGQCO87AAJc/AZ3NR7iZUICpB+dKFzCHv8C1dJvq+STbIU36UA=="],
 
-    "@rive-app/canvas-advanced": ["@rive-app/canvas-advanced@2.52.0", "", {}, "sha512-uvAijakO4vjzwCa09cyjyPDt44QxMblTWHnXtneBo93sQlXgpYs2SxrGHAJv+e2sLEqPSz1TBbOPGcmt2V8z0g=="],
+    "@rive-app/canvas-advanced": ["@rive-app/canvas-advanced@2.55.1", "", {}, "sha512-aJuH9s7EaYpt8qUh/KJcjpW8CCmqdBHIDENQQvijmf0gTFP4t3b1gR2dqALhOt2rPbCWhPkXXPba6vSTx9UnKA=="],
 
     "@rive-app/react-webgl2": ["@rive-app/react-webgl2@4.41.0", "", { "dependencies": { "@rive-app/webgl2": "2.54.0" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0" } }, "sha512-T3IC50cUqoteMDFAX/XNPIkDHXsaSI2IZkpHAmQk3cmMdFNlratiIuN/pW3qyrQU0uq6Mu7183Npp1yOvR9GEA=="],
 

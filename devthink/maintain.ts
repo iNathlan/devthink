@@ -174,7 +174,12 @@ const edits = [
      runtime face the nodeface law pins into a version range and reddened the
      gate with its own render). The member manifests stay untouched: the root
      walk below owns the engines floors alone. */
-  ...["argan", "cadria", "debonair", "stealthhead", "forge", "foundry", "vault", "getry", "saddle"].map((app) => [
+  /* the twelfth-module closure (the 2026-12-01 parity cure): cobaia and
+     pulse carry .nvmrc seats the render list never walked — the parity
+     gate reddened the day the node floor answered 26.14.0 for ten of the
+     family while the two stragglers kept the retired pin. every member
+     walks the same pin the os .nvmrc carries. */
+  ...["argan", "cadria", "cobaia", "debonair", "stealthhead", "forge", "foundry", "pulse", "vault", "getry", "saddle"].map((app) => [
     join(repoRoot, app, ".nvmrc"),
     `${nodepin}\n`,
   ]),

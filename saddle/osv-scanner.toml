@@ -1,0 +1,17 @@
+# the npm-bundled upstream-blocked seats (the unfreeze law, the same
+# grammar saddle/.trivyignore carries for the tsgo compiler seat): the
+# tar 7.5.23 and glob 14.0.5 seats live INSIDE the npm@12.2.0 tarball
+# (openclaw's exact pin; @semantic-release/npm carries its own npm
+# 11.21.2 with the same bundled seats) — npm@latest 12.2.3 still
+# declares bundled tar ^7.5.22, inside the CVE-2026-140252 range, and
+# no npm release bundles the patched rungs yet, so no manifest wave can
+# reach them. drop each row the day npm ships a release bundling
+# tar >= 8.0.0 / glob >= 14.0.6.
+
+[[IgnoredVulns]]
+id = "GHSA-25mm-r35j-6hgm"
+reason = "tar 7.5.23 bundled inside npm@12.2.0 (openclaw exact pin; npm@latest 12.2.3 still bundles tar ^7.5.22) - drop when npm ships a release bundling tar >= 8.0.0"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob 14.0.5 bundled inside npm@12.2.0 - drop when npm ships a release bundling glob >= 14.0.6"

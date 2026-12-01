@@ -238,7 +238,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           registry-url: https://registry.npmjs.org
           package-manager-cache: false
       - name: resolve release version
@@ -547,7 +547,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           registry-url: https://registry.npmjs.org
           package-manager-cache: false
       - name: resolve release version
@@ -857,7 +857,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           registry-url: https://npm.pkg.github.com
           package-manager-cache: false
       - name: resolve release version
@@ -1110,7 +1110,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           registry-url: https://npm.pkg.github.com
           package-manager-cache: false
       - name: resolve release version
@@ -1300,7 +1300,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           registry-url: https://gitlab.com/api/v4/packages/npm/
           package-manager-cache: false
       - name: resolve release version
@@ -1465,7 +1465,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -1638,7 +1638,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -1871,7 +1871,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -2018,7 +2018,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -2407,7 +2407,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -2618,7 +2618,7 @@ jobs:
     - name: Set up node
       uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
       with:
-        node-version: 26.13.1
+        node-version: 26.14.0
     - name: Resolve release version
       id: release
       env:
@@ -2753,7 +2753,7 @@ jobs:
     - name: Set up node
       uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
       with:
-        node-version: 26.13.1
+        node-version: 26.14.0
     - name: Resolve release version
       id: release
       env:
@@ -2894,7 +2894,7 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: Resolve release version
         id: release
         env:
@@ -3022,7 +3022,7 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: Resolve release version
         id: release
         env:
@@ -3144,7 +3144,7 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: Resolve release version
         id: release
         env:
@@ -3294,7 +3294,7 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: Resolve release version
         id: release
         env:
@@ -3470,7 +3470,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -3679,7 +3679,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -3949,7 +3949,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -4177,7 +4177,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -4367,7 +4367,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -4809,7 +4809,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: resolve release version
         id: release
         env:
@@ -5491,7 +5491,7 @@ jobs:
         # imports the osprofiles.ts source straight, no build step between.
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
       - name: Log in to GHCR
@@ -6653,7 +6653,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
 
       - name: setup bun
         uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
@@ -7104,7 +7104,7 @@ jobs:
       - name: setup node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
           package-manager-cache: false
       - name: resolve the saddle version and the family release tag
         # the resolver answers every firing the saddle-extension mold carries:

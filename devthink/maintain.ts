@@ -108,6 +108,31 @@ const next = {
    render bug the container image gate caught: the pnpm and bun entries re-read the disk state the
    node entry had already retired, so the file kept the stale baseline the render never composed). */
 const nodepin = next.engines.node.match(/^>=(\d+\.\d+\.\d+)/)[1];
+/* the NODE_IMAGE digest (the 5dbe3ec1 restamp law closed on the arg pin): the
+   Dockerfile arg carries the manifest-list digest of the pinned bookworm-slim
+   image, so the render restamps the version and the digest together — the
+   registry answer the imagedigests module fetches for the literal FROM lines,
+   fetched here for the arg pin the containerpack and runtime gates read
+   against the .nvmrc baseline. */
+const nodedigest = await (async () => {
+  const auth = await fetch(
+    "https://auth.docker.io/token?service=registry.docker.io&scope=repository:library/node:pull",
+  ).then((response) =>
+    response.ok
+      ? (response.json() as Promise<{ token?: string }>)
+      : Promise.reject(new Error("The docker registry auth did not answer.")),
+  );
+  const response = await fetch(`https://registry-1.docker.io/v2/library/node/manifests/${nodepin}-bookworm-slim`, {
+    headers: {
+      Authorization: `Bearer ${auth.token}`,
+      Accept: "application/vnd.oci.image.index.v1+json,application/vnd.docker.distribution.manifest.list.v2+json",
+    },
+  });
+  const digest = response.headers.get("docker-content-digest") ?? "";
+  if (!/^sha256:[0-9a-f]{64}$/.test(digest))
+    throw new Error("The node image registry did not answer a manifest digest for the pinned bookworm-slim tag.");
+  return digest;
+})();
 const pnmpattern = /(pnpm\/action-setup@.*\s*?\r?\n(?:.*\r?\n){0,3}?.*version: )\d+\.\d+\.\d+/;
 const bunpattern = /bun-version: \d+\.\d+\.\d+/g;
 const workflowpins: [string, [RegExp, string][]][] = [
@@ -174,7 +199,12 @@ const edits = [
      runtime face the nodeface law pins into a version range and reddened the
      gate with its own render). The member manifests stay untouched: the root
      walk below owns the engines floors alone. */
-  ...["argan", "cadria", "debonair", "stealthhead", "forge", "foundry", "vault", "getry", "saddle"].map((app) => [
+  /* the twelfth-module closure (the 2026-12-01 parity cure): cobaia and
+     pulse carry .nvmrc seats the render list never walked — the parity
+     gate reddened the day the node floor answered 26.14.0 for ten of the
+     family while the two stragglers kept the retired pin. every member
+     walks the same pin the os .nvmrc carries. */
+  ...["argan", "cadria", "cobaia", "debonair", "stealthhead", "forge", "foundry", "pulse", "vault", "getry", "saddle"].map((app) => [
     join(repoRoot, app, ".nvmrc"),
     `${nodepin}\n`,
   ]),
@@ -215,10 +245,15 @@ const edits = [
     "Dockerfile",
     (await readFile("Dockerfile", "utf8"))
       .replace(/FROM node:\d+(?:\.\d+){0,2}-bookworm-slim/, `FROM node:${nodepin}-bookworm-slim`)
-      /* the merged Dockerfile pins the baseline through the NODE_IMAGE arg the stages share */
+      /* the merged Dockerfile pins the baseline through the NODE_IMAGE arg the
+         stages share — the arg carries the manifest-list digest the 5dbe3ec1
+         restamp pinned, so the render walks the version and the digest
+         together (the bare-form grammar the render carried was a silent no-op
+         the day the digest landed: the pin stayed behind while the .nvmrc
+         walked and the containerpack gate reddened on the split) */
       .replace(
-        /ARG NODE_IMAGE="node:\d+(?:\.\d+){0,2}-bookworm-slim"/,
-        `ARG NODE_IMAGE="node:${nodepin}-bookworm-slim"`,
+        /ARG NODE_IMAGE="node:\d+(?:\.\d+){0,2}-bookworm-slim(?:@sha256:[0-9a-f]{64})?"/,
+        `ARG NODE_IMAGE="node:${nodepin}-bookworm-slim@${nodedigest}"`,
       )
       /* the runtime version arg walks with the same pin: the nodefetch stage
          extracts the tarball of the exact baseline the .nvmrc carries, and the

@@ -1012,3 +1012,26 @@ zip = "9.5.1"
 zstd = "0.14.0"
 zune-core = "0.5.3"
 zune-jpeg = "0.5.15"
+
+
+# the hipstr yank bridge (the 2026-12-01 cure the security schedule
+# demanded): the hipstr release wave of 2026-11-28 shipped 0.8.1, 0.8.2
+# and 0.9.0 and yanked the whole old line with them - 0.5.0, 0.5.1, 0.6.0,
+# 0.7.0 and 0.8.0 went dark between the 28/11 push that passed and the
+# 30/11 schedule that failed - and the deno seat the pctx family answers
+# has no live rung to reach since: every deno_resolver the pctx_executor
+# line can seat pins a deno_semver that demands hipstr ^0.6 on unix and
+# windows (pctx_code_mode 0.5.0 -> pctx_executor 0.2.2 -> deno_resolver
+# 0.58.0 -> deno_semver =0.9.1 -> hipstr ^0.6, and the 0.7/0.8/0.10
+# deno_semver rungs carry the same ^0.6 seat), so no version walk inside
+# the pctx seats heals a fresh lockfile. the patch answers the bridge the
+# same way the direct rmcp and rsa floors answer their rungs: hipstr
+# resolves from the upstream's own 0.6.0 release (the tag the rev pins -
+# the immutable ref law the action pins ride, never the moving tag), never
+# a fork and never a drift, and the audited graph keeps every seat the
+# union blob declares. the row retires the moment the registry can seat a
+# live rung again - a deno_semver that floors hipstr ^0.8/^0.9, a hipstr
+# 0.6.1, or an unyank of the 0.6 line (the same unfreeze law the ignore
+# lane documents for every row it carries).
+[patch.crates-io]
+hipstr = { git = "https://github.com/polazarus/hipstr", rev = "b975b97bd465891953938e0ad21d97f649df12b8" }

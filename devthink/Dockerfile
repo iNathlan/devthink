@@ -187,7 +187,7 @@
 # carry: the digest rides the tag so every pull of the image family lands
 # the exact bytes the ladder audited (the scorecard pin rule the code
 # scanning alerts 1965-1967 asked for).
-ARG NODE_IMAGE="node:26.13.1-bookworm-slim@sha256:5df79989ed685e09f0a98019db4cebfb22fb9df1a53c0161664a011f7ff6b0f1"
+ARG NODE_IMAGE="node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c"
 
 # the runtime node version of the five-architecture surface (the 2.0.16
 # pass): the nodejs.org distribution answers official linux tarballs for

@@ -364,8 +364,17 @@ jobs:
       # release upstream, the minimatch globparts seat bundled inside the
       # aws-cdk-lib tarball) ride the dependency-review allow-ghsas row
       # and the comments the battery carries, never a config file.
+      # the per-subtree scope law (the 2026-12-03 wave proved it live): a
+      # subdirectory toml filters its own subtree only, so the app locks
+      # the recursive walk reaches would answer their bundled seats
+      # unfiltered. the --config flag seats the one documented exception
+      # lane — the saddle osv-scanner.toml, the same blessed grammar
+      # saddle/.trivyignore carries — as the scan's single config: every
+      # row names its exact upstream-blocked condition and its unfreeze
+      # law, one lane family-wide, no root file.
       scan-args: |-
         --recursive
+        --config=./saddle/osv-scanner.toml
         ./
     permissions:
       actions: read

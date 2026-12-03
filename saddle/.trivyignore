@@ -39,3 +39,28 @@ CVE-2026-112366
 # 7.0.0 — never broaden, never silently suppress: this seat alone documents
 # the upstream-blocked lane the way the tsgo and picomatch seats do).
 CVE-2026-124851
+# the npm-bundled tar mass advisory seat (the 2026-12-02 publication hit
+# the whole tar 7.x line at once; every fix rides 8.0.x): the tar 7.5.23
+# inside the npm@12.2.0 tarball (openclaw exact pin) cannot be reached by
+# any manifest wave — npm@latest 12.2.3 still declares bundled tar ^7.5.22.
+# drop each row the day npm ships a release bundling tar >= 8.0.0.
+CVE-2026-140230
+CVE-2026-140231
+CVE-2026-140234
+CVE-2026-140235
+CVE-2026-140236
+CVE-2026-140237
+CVE-2026-140238
+CVE-2026-140239
+CVE-2026-140240
+CVE-2026-140241
+CVE-2026-140242
+CVE-2026-140244
+CVE-2026-140245
+CVE-2026-140246
+CVE-2026-140247
+CVE-2026-140248
+CVE-2026-140249
+CVE-2026-140250
+CVE-2026-140251
+CVE-2026-140252
